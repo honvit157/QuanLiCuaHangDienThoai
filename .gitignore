@@ -1,22 +1,5 @@
-# Ẩn các tệp sinh ra khi biên dịch
 bin/
 obj/
+.vs/
 *.user
 *.suo
-.vs/
-
-# Ẩn tệp rác của hệ điều hành
-Thumbs.db
-desktop.ini
-.DS_Store
-
-# Ẩn tệp nhật ký do ứng dụng sinh ra khi chạy
-Logs/
-
-# Ẩn tệp tạm của Python
-__pycache__/
-*.pyc
-build/
-
-# Lưu ý: thư mục Images/ (banner khuyến mãi, ảnh sản phẩm) được đưa lên kho
-# vì Dashboard cần đọc ảnh từ <thư mục chạy>\Images khi mở Form10.
