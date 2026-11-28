@@ -230,7 +230,6 @@ namespace De01QLNhanSu
             this.dgvNhanVien.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvNhanVien.Size = new System.Drawing.Size(520, 420);
             this.dgvNhanVien.TabIndex = 1;
-            this.dgvNhanVien.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvNhanVien_CellClick);
             // 
             // colMaNV
             // 
@@ -288,7 +287,6 @@ namespace De01QLNhanSu
             this.btnThem.TabIndex = 2;
             this.btnThem.Text = "&Thêm";
             this.btnThem.UseVisualStyleBackColor = true;
-            this.btnThem.Click += new System.EventHandler(this.btnThem_Click);
             // 
             // btnSua
             // 
@@ -298,7 +296,6 @@ namespace De01QLNhanSu
             this.btnSua.TabIndex = 3;
             this.btnSua.Text = "&Sửa";
             this.btnSua.UseVisualStyleBackColor = true;
-            this.btnSua.Click += new System.EventHandler(this.btnSua_Click);
             // 
             // btnXoa
             // 
@@ -308,7 +305,6 @@ namespace De01QLNhanSu
             this.btnXoa.TabIndex = 4;
             this.btnXoa.Text = "&Xóa";
             this.btnXoa.UseVisualStyleBackColor = true;
-            this.btnXoa.Click += new System.EventHandler(this.btnXoa_Click);
             // 
             // btnLamMoi
             // 
@@ -318,7 +314,6 @@ namespace De01QLNhanSu
             this.btnLamMoi.TabIndex = 5;
             this.btnLamMoi.Text = "&Làm mới";
             this.btnLamMoi.UseVisualStyleBackColor = true;
-            this.btnLamMoi.Click += new System.EventHandler(this.btnLamMoi_Click);
             // 
             // btnThongKe
             // 
@@ -328,7 +323,6 @@ namespace De01QLNhanSu
             this.btnThongKe.TabIndex = 6;
             this.btnThongKe.Text = "Thống &kê";
             this.btnThongKe.UseVisualStyleBackColor = true;
-            this.btnThongKe.Click += new System.EventHandler(this.btnThongKe_Click);
             // 
             // btnThoat
             // 
@@ -338,7 +332,6 @@ namespace De01QLNhanSu
             this.btnThoat.TabIndex = 7;
             this.btnThoat.Text = "T&hoát";
             this.btnThoat.UseVisualStyleBackColor = true;
-            this.btnThoat.Click += new System.EventHandler(this.btnThoat_Click);
             // 
             // frmQuanLyNhanVien
             // 
@@ -356,7 +349,6 @@ namespace De01QLNhanSu
             this.Name = "frmQuanLyNhanVien";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "QUẢN LÝ NHÂN VIÊN";
-            this.Load += new System.EventHandler(this.frmQuanLyNhanVien_Load);
             this.grpNhap.ResumeLayout(false);
             this.grpNhap.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvNhanVien)).EndInit();

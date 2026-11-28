@@ -9,10 +9,5 @@ namespace De01QLNhanSu
         {
             InitializeComponent();
         }
-
-        private void btnDong_Click(object sender, EventArgs e)
-        {
-            this.Close();
-        }
     }
 }

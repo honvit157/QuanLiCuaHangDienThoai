@@ -55,7 +55,6 @@ namespace De01QLNhanSu
             this.btnDong.TabIndex = 1;
             this.btnDong.Text = "Đ&óng";
             this.btnDong.UseVisualStyleBackColor = true;
-            this.btnDong.Click += new System.EventHandler(this.btnDong_Click);
             // 
             // frmBaoCao
             // 

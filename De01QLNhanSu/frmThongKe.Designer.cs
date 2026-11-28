@@ -77,7 +77,6 @@ namespace De01QLNhanSu
             this.btnTimKiem.TabIndex = 4;
             this.btnTimKiem.Text = "&Tìm kiếm";
             this.btnTimKiem.UseVisualStyleBackColor = true;
-            this.btnTimKiem.Click += new System.EventHandler(this.btnTimKiem_Click);
             // 
             // dgvNhanVien
             // 
@@ -141,7 +140,6 @@ namespace De01QLNhanSu
             this.btnXuatBaoCao.TabIndex = 7;
             this.btnXuatBaoCao.Text = "&Xuất báo cáo";
             this.btnXuatBaoCao.UseVisualStyleBackColor = true;
-            this.btnXuatBaoCao.Click += new System.EventHandler(this.btnXuatBaoCao_Click);
             // 
             // btnDong
             // 
@@ -151,7 +149,6 @@ namespace De01QLNhanSu
             this.btnDong.TabIndex = 8;
             this.btnDong.Text = "Đ&óng";
             this.btnDong.UseVisualStyleBackColor = true;
-            this.btnDong.Click += new System.EventHandler(this.btnDong_Click);
             // 
             // frmThongKe
             // 
@@ -172,7 +169,6 @@ namespace De01QLNhanSu
             this.Name = "frmThongKe";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "TÌM KIẾM VÀ THỐNG KÊ";
-            this.Load += new System.EventHandler(this.frmThongKe_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvNhanVien)).EndInit();
             this.grpThongKe.ResumeLayout(false);
             this.grpThongKe.PerformLayout();
